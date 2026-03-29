@@ -1,0 +1,804 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "1e0c79e9-7de0-4eee-b9c5-f27132635fb8": {
+          "type": "title",
+          "settings": {
+            "spacing_bottom": "1"
+          }
+        },
+        "8effeb43-55b7-4ec4-ab9b-68bcd89b865b": {
+          "type": "price",
+          "settings": {
+            "spacing_bottom": "1",
+            "show_price_tax_info": true,
+            "show_price_shipping_info": false,
+            "show_price_custom_info": ""
+          }
+        },
+        "8604a6ff-ad0b-44dd-8068-1de4e062f8e8": {
+          "type": "buy_buttons",
+          "settings": {
+            "spacing_bottom": "1",
+            "show_quantity": true,
+            "quantity_type": "inline",
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": false
+          }
+        },
+        "text_d4pg97": {
+          "type": "text",
+          "settings": {
+            "spacing_bottom": "1",
+            "text": "Sugar Free & Dairy Free",
+            "text_style": "body",
+            "link_to_resource": "none"
+          }
+        },
+        "b2dabe12-2158-4ba6-bc54-9baae453acf5": {
+          "type": "text",
+          "settings": {
+            "spacing_bottom": "1",
+            "text": "100% Fruiting Bodied",
+            "text_style": "body",
+            "link_to_resource": "none"
+          }
+        },
+        "1ad0121e-439d-45c0-b45d-4f080836ade5": {
+          "type": "text",
+          "settings": {
+            "spacing_bottom": "1",
+            "text": "100% Pure Organic Mushroom",
+            "text_style": "body",
+            "link_to_resource": "none"
+          }
+        },
+        "text_iYBpPE": {
+          "type": "text",
+          "settings": {
+            "spacing_bottom": "1",
+            "text": "No Additives, Fillers or Preservatives",
+            "text_style": "body",
+            "link_to_resource": "none"
+          }
+        },
+        "content_tabs_fEGJi4": {
+          "type": "content_tabs",
+          "settings": {
+            "tabs_alignment": "start",
+            "tabs_content_alignment": "start"
+          }
+        },
+        "description_qA3HqH": {
+          "type": "description",
+          "disabled": true,
+          "settings": {
+            "spacing_bottom": "auto",
+            "behaviour": "tab",
+            "heading": "Description",
+            "text_truncate": 0,
+            "icon": "theme-plus"
+          }
+        },
+        "content_block_idt6CB": {
+          "type": "content_block",
+          "settings": {
+            "behaviour": "row",
+            "heading": "Description",
+            "row_content": "",
+            "icon": "",
+            "page": "",
+            "spacing_bottom": "0"
+          }
+        },
+        "content_block_y7VbNC": {
+          "type": "content_block",
+          "settings": {
+            "behaviour": "row",
+            "heading": "Delivery & Returns",
+            "row_content": "",
+            "icon": "",
+            "page": "",
+            "spacing_bottom": "0"
+          }
+        },
+        "1e939cd6-0958-4135-a9e5-c50faef01437": {
+          "type": "variant_picker",
+          "settings": {
+            "title": "Variant picker",
+            "spacing_bottom": "1",
+            "variant_picker_type": "buttons",
+            "show_variant_images": false,
+            "variant_picker_layout": "product-selector--default",
+            "size_guide_page": "size-guide",
+            "sizes_option": "Size"
+          }
+        },
+        "1e939cd6-0955-4135-a9e5-c50faef01437": {
+          "type": "purchase_options",
+          "settings": {
+            "spacing_bottom": "1"
+          }
+        },
+        "e6d841d6-2f71-40b3-956a-912df13f9f6e": {
+          "type": "inventory_notice",
+          "settings": {
+            "spacing_bottom": "1",
+            "inventory_threshold": 15,
+            "notice_just_text": true
+          }
+        },
+        "7be6b89c-da83-4ff2-9b85-44fb28cbfa27": {
+          "type": "pickup-availability",
+          "settings": {
+            "spacing_bottom": "1"
+          }
+        },
+        "content_grid_W3Mqy6": {
+          "type": "content_grid",
+          "settings": {
+            "heading": "Fast global shipping",
+            "icon": "theme-box"
+          }
+        },
+        "content_grid_iCJFCN": {
+          "type": "content_grid",
+          "settings": {
+            "heading": "Free returns",
+            "icon": "theme-return"
+          }
+        },
+        "content_grid_HTRRPP": {
+          "type": "content_grid",
+          "settings": {
+            "heading": "100% secure payments",
+            "icon": "theme-padlock"
+          }
+        },
+        "content_grid_AAkHkC": {
+          "type": "content_grid",
+          "settings": {
+            "heading": "Free climate compensated shipping",
+            "icon": "option-apple"
+          }
+        },
+        "complementary_products_h7nWQd": {
+          "type": "complementary_products",
+          "settings": {
+            "spacing_bottom": "1",
+            "heading": "You may also like",
+            "icon": "theme-box",
+            "limit": 4
+          }
+        },
+        "goback_WQBHtg": {
+          "type": "goback",
+          "settings": {
+            "goback_style": "text",
+            "goback_label": "Back",
+            "display_goback_mobile": "on-media"
+          }
+        }
+      },
+      "block_order": [
+        "1e0c79e9-7de0-4eee-b9c5-f27132635fb8",
+        "8effeb43-55b7-4ec4-ab9b-68bcd89b865b",
+        "8604a6ff-ad0b-44dd-8068-1de4e062f8e8",
+        "text_d4pg97",
+        "b2dabe12-2158-4ba6-bc54-9baae453acf5",
+        "1ad0121e-439d-45c0-b45d-4f080836ade5",
+        "text_iYBpPE",
+        "content_tabs_fEGJi4",
+        "description_qA3HqH",
+        "content_block_idt6CB",
+        "content_block_y7VbNC",
+        "1e939cd6-0958-4135-a9e5-c50faef01437",
+        "1e939cd6-0955-4135-a9e5-c50faef01437",
+        "e6d841d6-2f71-40b3-956a-912df13f9f6e",
+        "7be6b89c-da83-4ff2-9b85-44fb28cbfa27",
+        "content_grid_W3Mqy6",
+        "content_grid_iCJFCN",
+        "content_grid_HTRRPP",
+        "content_grid_AAkHkC",
+        "complementary_products_h7nWQd",
+        "goback_WQBHtg"
+      ],
+      "disabled": true,
+      "settings": {
+        "product_media_layout": "product__media-layout--full",
+        "product_media_layout_mobile": "product__media-layout--full--sm",
+        "product_media_with_thumbs": "desktop_and_mobile",
+        "product_media_thumbs_ratio": "portrait",
+        "product_media_object_fit": "contain",
+        "adaptive_ratio_and_auto_height": "default",
+        "media_transparent_background": true,
+        "disable_media_zoom": false,
+        "gallery_arrows_show_on": "desktop",
+        "display_media_gallery_pagination": "none",
+        "show_media_index": false,
+        "media_gallery_info": "",
+        "metafield_as_seen_on": "",
+        "color_scheme_arrows": "",
+        "enable_sticky_info": true,
+        "enable_actions_bar": true,
+        "media_grid_size": "large",
+        "media_grid_position": "start",
+        "grid_gap": "1",
+        "spacing_grid": 1.6,
+        "grid_content_alignment": "start",
+        "section_width": "max-w-fluid",
+        "color_scheme": "",
+        "spacing_top": "0",
+        "spacing_bottom": "0"
+      }
+    },
+    "complete_the_set_LAN4cq": {
+      "type": "complete-the-set",
+      "blocks": {
+        "collapsible_UeyH3r": {
+          "type": "collapsible",
+          "settings": {
+            "block_type": "drawer",
+            "heading": "Description",
+            "link": "",
+            "content": "<p>Chaga is the immune system's powerhouse, it is one of the most potent natural superfoods in the world. A single teaspoon of Chaga is said to have the same amount of antioxidants as a whopping 600 blueberries. This mighty mushroom is an all-around immunity juggernaut— anti-inflammatory, antiviral, antibacterial, and antifungal. A true legend in the mushroom game. </p>",
+            "page": ""
+          }
+        },
+        "collapsible_A663MD": {
+          "type": "collapsible",
+          "settings": {
+            "block_type": "drawer",
+            "heading": "Delivery & Returns",
+            "link": "",
+            "content": "<p>Shipping and returns can be inserted here.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_qFP38k": {
+          "type": "collapsible",
+          "settings": {
+            "block_type": "drawer",
+            "heading": "Contact us",
+            "link": "",
+            "content": "<p>Contact information can be entered here.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_UeyH3r",
+        "collapsible_A663MD",
+        "collapsible_qFP38k"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Complete the <em>set</em>",
+        "heading_size": "h3",
+        "content_type": "products",
+        "featured_image_aspect_ratio": "4/3",
+        "flip_desktop": true,
+        "flip_mobile": true,
+        "section_width": "max-w-page",
+        "color_scheme": "",
+        "spacing_top": "2",
+        "spacing_bottom": "2"
+      }
+    },
+    "recommendations": {
+      "type": "product-recommendations",
+      "disabled": true,
+      "settings": {
+        "layout": "layout-1",
+        "enable_slideshow_overflow": false,
+        "heading": "You may also like",
+        "heading_size": "h3",
+        "subheading": "",
+        "button_label": "View all",
+        "button_link": "",
+        "button_style": "button--filled",
+        "show_navigation_arrows": true,
+        "slider_autoplay": 10,
+        "tabs_button_style": "tab-btn-filled",
+        "max_products": 8,
+        "show_unavailable_products": false,
+        "section_width": "max-w-page",
+        "color_scheme": "",
+        "spacing_top": "4",
+        "spacing_bottom": "4"
+      }
+    },
+    "benefits_cQkaGh": {
+      "type": "benefits",
+      "blocks": {
+        "benefit_WKqMVF": {
+          "type": "benefit",
+          "settings": {
+            "icon": "shopify://shop_images/Frame_2147228878.svg",
+            "title": "Boosts Brain Health",
+            "subtitle": "Enhances memory, focus, and cognitive performance."
+          }
+        },
+        "benefit_t6Y68M": {
+          "type": "benefit",
+          "settings": {
+            "icon": "shopify://shop_images/Frame_2147228878_1.svg",
+            "title": "Supports Nerve Growth",
+            "subtitle": "Stimulates nerve growth, promoting brain health."
+          }
+        },
+        "benefit_zetj78": {
+          "type": "benefit",
+          "settings": {
+            "icon": "shopify://shop_images/Frame_2147228878_2.svg",
+            "title": "Reduces Inflammation",
+            "subtitle": "Fights inflammation and oxidative stress naturally."
+          }
+        },
+        "benefit_KrxLfN": {
+          "type": "benefit",
+          "settings": {
+            "icon": "shopify://shop_images/Frame_2147228878_3.svg",
+            "title": "Enhances Mood",
+            "subtitle": "Reduces anxiety and promotes emotional balance."
+          }
+        }
+      },
+      "block_order": [
+        "benefit_WKqMVF",
+        "benefit_t6Y68M",
+        "benefit_zetj78",
+        "benefit_KrxLfN"
+      ],
+      "name": "Benefits Section",
+      "settings": {
+        "sec_img_desk": "shopify://shop_images/Our_story.png",
+        "sec_img_mob": "shopify://shop_images/Our_story_2.png",
+        "section_bg": "linear-gradient(255deg, rgba(195, 255, 222, 1) 11%, rgba(254, 98, 146, 1) 49%, rgba(250, 220, 54, 1) 87%)",
+        "title": "Real Benefits You Can Feel",
+        "subtitle": "If you don't love the results, just email us for a 100% refund on your first purchase!",
+        "image": "shopify://shop_images/Rectangle_6.png",
+        "button_text": "Shop Pure Filth",
+        "button_link": "",
+        "button_icon": "shopify://shop_images/Frame_2147242027_1.svg",
+        "button_bg": "#000000",
+        "button_icon_bg": "#ffffff",
+        "text_color": "#ffffff",
+        "padding_top_desktop": 80,
+        "padding_bottom_desktop": 80,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 40
+      }
+    },
+    "story_behind_TKeagc": {
+      "type": "story-behind",
+      "name": "Story Behind Section",
+      "settings": {
+        "abs_image": "shopify://shop_images/tempImageYExoTd_1.png",
+        "image": "shopify://shop_images/ePJSJxHeS4ly70wLMQTfrIz4sM.png_1.png",
+        "title": "Fuel Your Mind, Naturally",
+        "description": "<p><strong>Lion’s Mane</strong> is a functional mushroom known for supporting focus, mental clarity, and a calm, balanced state — without stimulants.</p><p></p><ul><li>Premium functional mushroom sourced from the fruiting body</li><li>Naturally rich in hericenones and erinacines</li><li>Contains beta-glucans and polysaccharides</li><li>Finely milled into pure powder form</li><li>High-quality mushroom material for potency and consistency</li><li>No fillers or unnecessary additives</li></ul>",
+        "list_icon": "shopify://shop_images/verify_4fb1713f-9459-42e1-8740-4abcd7aeffc0.svg",
+        "button_text": "Shop Pure Filth",
+        "button_link": "shopify://collections/all",
+        "button_icon": "shopify://shop_images/Frame_2147242027_1.svg",
+        "section_bg": "#ffffff",
+        "button_bg": "#000000",
+        "button_icon_bg": "#ffffff",
+        "padding_top_desktop": 100,
+        "padding_bottom_desktop": 100,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40
+      }
+    },
+    "enjoy_slider_fPXa9h": {
+      "type": "enjoy-slider",
+      "blocks": {
+        "slide_UWhNpb": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/74e8c5f91ee7aea4132572952cea18680bdfcfd2.png",
+            "step": "First Step",
+            "title": "Add Your Filth",
+            "subtitle": "Scoop one heaping teaspoon into your glass for the perfect start to your day."
+          }
+        },
+        "slide_dUQCh6": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/ee605e729e4ea58af286d149f83c2ad4b943ddb6.png",
+            "step": "Second Step",
+            "title": "Stir Well for Smoothness",
+            "subtitle": "Pour in hot water and stir thoroughly until everything dissolves and the drink is smooth."
+          }
+        },
+        "slide_Wan4td": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/30c45874d1d953cc7a0e2f6efa229773fc47d4ca.png",
+            "step": "Third Step",
+            "title": "Add Milk for Creaminess",
+            "subtitle": "For a richer flavor, add milk; otherwise, enjoy it natural and earthy in taste."
+          }
+        }
+      },
+      "block_order": [
+        "slide_UWhNpb",
+        "slide_dUQCh6",
+        "slide_Wan4td"
+      ],
+      "name": "Enjoy Slider",
+      "settings": {
+        "section_bg": "",
+        "title": "How to Enjoy Your Filth",
+        "desktop_slides": 3,
+        "mobile_slides": 1.1,
+        "padding_top_desktop": 0,
+        "padding_bottom_desktop": 100,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40
+      }
+    },
+    "special_section_74QzEN": {
+      "type": "special-section",
+      "blocks": {
+        "top_card_8bnhGk": {
+          "type": "top_card",
+          "settings": {
+            "head_icon": "shopify://shop_images/icon.svg_-_2026-01-26T131622.723_1.svg",
+            "title": "Nothing Hidden Nothing Added",
+            "list_icon": "shopify://shop_images/Image_1.svg",
+            "image": "shopify://shop_images/image_2793_5.png",
+            "item_1": "Boosts Brain Health & Focus",
+            "item_2": "Promotes Nerve Growth & Clarity",
+            "item_3": "100% Pure, No Additives",
+            "item_4": "",
+            "item_5": "",
+            "item_6": ""
+          }
+        },
+        "bottom_card_4DXj6B": {
+          "type": "bottom_card",
+          "settings": {
+            "title": "100% Pure. One Ingredient.",
+            "image": "shopify://shop_images/Frame_2147241899.png",
+            "icon_1": "shopify://shop_images/Frame_2147241930.svg",
+            "item_1": "100% Organic",
+            "icon_2": "shopify://shop_images/Group_2.svg",
+            "item_2": "NO Additives",
+            "icon_3": "shopify://shop_images/Group_3.svg",
+            "item_3": "Non GMO",
+            "item_4": "",
+            "item_5": "",
+            "item_6": ""
+          }
+        }
+      },
+      "block_order": [
+        "top_card_8bnhGk",
+        "bottom_card_4DXj6B"
+      ],
+      "name": "Special Section",
+      "settings": {
+        "title": "What Makes Lion's Mane Special?",
+        "bg_desktop": "shopify://shop_images/Frame_2147241929.png",
+        "bg_mobile": "shopify://shop_images/Frame_2147241929.png",
+        "main_image": "shopify://shop_images/Background_Border.png",
+        "overlay_icon": "shopify://shop_images/image_2819.png",
+        "overlay_title": "FDA Approved",
+        "overlay_text": "Trusted quality, every scoop guaranteed safe.",
+        "padding_top_desktop": 80,
+        "padding_bottom_desktop": 80,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40
+      }
+    },
+    "video_slider_3AjVyW": {
+      "type": "video-slider",
+      "blocks": {
+        "video_zk64Jz": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/PUREFILTHSTEP1-ezgif.com-gif-to-mp4-converter.mp4"
+          }
+        },
+        "video_jhCT9r": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/PUREFILTHSTEP1-ezgif.com-gif-to-mp4-converter.mp4"
+          }
+        },
+        "video_FKFqaC": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/PUREFILTHSTEP1-ezgif.com-gif-to-mp4-converter.mp4"
+          }
+        },
+        "video_FMNwdp": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/PUREFILTHSTEP1-ezgif.com-gif-to-mp4-converter.mp4"
+          }
+        },
+        "video_gTqK8G": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/PUREFILTHSTEP1-ezgif.com-gif-to-mp4-converter.mp4"
+          }
+        },
+        "video_3gFhMz": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/PUREFILTHSTEP1-ezgif.com-gif-to-mp4-converter.mp4"
+          }
+        }
+      },
+      "block_order": [
+        "video_zk64Jz",
+        "video_jhCT9r",
+        "video_FKFqaC",
+        "video_FMNwdp",
+        "video_gTqK8G",
+        "video_3gFhMz"
+      ],
+      "name": "Video Slider Formulas",
+      "settings": {
+        "stars_image": "shopify://shop_images/Frame_36_4.svg",
+        "rating_text": "2,440+ Reviews",
+        "header_text": "what our loyal customers are saying?",
+        "slides_per_view_desktop": 4,
+        "background_color": "#fffcf6",
+        "padding_top_desktop": 100,
+        "padding_bottom_desktop": 100,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "items_primary_color": "",
+        "items_light_color": ""
+      }
+    },
+    "money_back_aG9pad": {
+      "type": "money-back",
+      "blocks": {
+        "money_back_E8gxCw": {
+          "type": "money_back",
+          "settings": {
+            "icon": "shopify://shop_images/icon.svg_-_2026-02-18T145338.690_1.svg",
+            "title": "SAVE 30% For Life",
+            "subtitle": "Subscribe and save on every order. Modify anytime. Cancel anytime."
+          }
+        },
+        "money_back_hMc3kg": {
+          "type": "money_back",
+          "settings": {
+            "icon": "shopify://shop_images/icon.svg_-_2025-12-12T181535.825_1.svg",
+            "title": "FREE SHIPPING",
+            "subtitle": "Orders over $75 ship free. Track your order every step of the way."
+          }
+        },
+        "money_back_A3tpDi": {
+          "type": "money_back",
+          "settings": {
+            "icon": "shopify://shop_images/icon.svg_-_2026-02-18T180903.372_1.svg",
+            "title": "CANCEL ANYTIME",
+            "subtitle": "Subscribe and save on every order. Modify anytime. Cancel anytime."
+          }
+        }
+      },
+      "block_order": [
+        "money_back_E8gxCw",
+        "money_back_hMc3kg",
+        "money_back_A3tpDi"
+      ],
+      "name": "Money Back Section",
+      "settings": {
+        "content_bg-img_desk": "shopify://shop_images/Our_story.png",
+        "content_bg-img_mob": "shopify://shop_images/Our_story_2.png",
+        "image": "shopify://shop_images/Frame_2147242178.png",
+        "subtitle": "",
+        "title": "30 day money back guarantee",
+        "button_text": "Shop Pure Filth",
+        "button_link": "shopify://collections/all",
+        "button_icon": "shopify://shop_images/Frame_2147242027_1.svg",
+        "section_bg": "#ffffff",
+        "Content_bg": "linear-gradient(130.76deg, rgba(221, 204, 255, 1) 2.27%, rgba(255, 191, 193, 0.4) 51.14%, rgba(253, 212, 243, 1) 100.01%)",
+        "button_bg": "#000000",
+        "button_icon_bg": "#ffffff",
+        "padding_top_desktop": 180,
+        "padding_bottom_desktop": 100,
+        "padding_top_mobile": 70,
+        "padding_bottom_mobile": 40
+      }
+    },
+    "testimonial_YNU6TX": {
+      "type": "testimonial",
+      "blocks": {
+        "testimonial_FT3Gtf": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_160813.png",
+            "stars": "shopify://shop_images/Stars_1.svg",
+            "message": "\"Perfect way to start my day, I mix my\nmushrooms to get all the benefits in one\nsupercharged morning coffee.\"",
+            "name": "Steph.G"
+          }
+        },
+        "testimonial_AmmcKy": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_160813.png",
+            "stars": "shopify://shop_images/Stars_1.svg",
+            "message": "\"I normally struggle to concentrate for\nlong periods when editing and require\n20 coffees to get through it (giving me\njitters). This Lion's Mane is a game\nchanger for me No jitters, just laser\nfocus.\"",
+            "name": "Max.F"
+          }
+        },
+        "testimonial_cDn9rc": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_160813_1.png",
+            "stars": "shopify://shop_images/Stars_1.svg",
+            "message": "\"Since moving to Dubai, my gut hasn't\nbeen happy. I’ve tested multiple\ndifferent supplements and none have\nworked until I tried Pure Filth’s Turkey\nTail. It’s amazing!\"",
+            "name": "Steph.G"
+          }
+        },
+        "testimonial_ce4Ne3": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_160813_1.png",
+            "stars": "shopify://shop_images/Stars_1.svg",
+            "message": "\"Always struggled to concentrate due to\nhaving ADHD. This is no longer the\ncase. Never knew it was possible to\nconcentrate like this!\"",
+            "name": "Steph.G"
+          }
+        },
+        "testimonial_Rj3ThE": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_160813_1.png",
+            "stars": "shopify://shop_images/Stars_1.svg",
+            "message": "\"Always struggled to concentrate due to\nhaving ADHD. This is no longer the\ncase. Never knew it was possible to\nconcentrate like this!\"",
+            "name": "Steph.G"
+          }
+        },
+        "testimonial_mNy6PF": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_160813_1.png",
+            "stars": "shopify://shop_images/Stars_1.svg",
+            "message": "\"Always struggled to concentrate due to\nhaving ADHD. This is no longer the\ncase. Never knew it was possible to\nconcentrate like this!\"",
+            "name": "Steph.G"
+          }
+        },
+        "testimonial_ciDMFt": {
+          "type": "testimonial",
+          "settings": {
+            "image": "shopify://shop_images/Rectangle_160813_1.png",
+            "stars": "shopify://shop_images/Stars_1.svg",
+            "message": "\"Always struggled to concentrate due to\nhaving ADHD. This is no longer the\ncase. Never knew it was possible to\nconcentrate like this!\"",
+            "name": "Steph.G"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_FT3Gtf",
+        "testimonial_AmmcKy",
+        "testimonial_cDn9rc",
+        "testimonial_ce4Ne3",
+        "testimonial_Rj3ThE",
+        "testimonial_mNy6PF",
+        "testimonial_ciDMFt"
+      ],
+      "name": "Testimonial Slider",
+      "settings": {
+        "section_bg": "",
+        "card_bg": "#f8f6ef",
+        "title": "What Our Customers Say",
+        "slides_per_view": 3.5,
+        "center_slide": true,
+        "padding_top_desktop": 100,
+        "padding_bottom_desktop": 100,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40
+      }
+    },
+    "pdp_faqs_tiNRVd": {
+      "type": "pdp-faqs",
+      "blocks": {
+        "accordion_item_gW8bkU": {
+          "type": "accordion_item",
+          "settings": {
+            "question": "What is Lion’s Mane?",
+            "answer": "<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi quaerat architecto maiores eius aliquid voluptatum nesciunt, dolorum asperiores veritatis itaque!</p>"
+          }
+        },
+        "accordion_item_BAtKnY": {
+          "type": "accordion_item",
+          "settings": {
+            "question": "What does Lion’s Mane help with?",
+            "answer": "<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi quaerat architecto maiores eius aliquid voluptatum nesciunt, dolorum asperiores veritatis itaque!</p>"
+          }
+        },
+        "accordion_item_kHLwPL": {
+          "type": "accordion_item",
+          "settings": {
+            "question": "Is Pure Filth Lion’s Mane blended with anything else?",
+            "answer": "<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi quaerat architecto maiores eius aliquid voluptatum nesciunt, dolorum asperiores veritatis itaque!</p>"
+          }
+        },
+        "accordion_item_aJgbxJ": {
+          "type": "accordion_item",
+          "settings": {
+            "question": "Will this make me feel wired or overstimulated?",
+            "answer": "<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi quaerat architecto maiores eius aliquid voluptatum nesciunt, dolorum asperiores veritatis itaque!</p>"
+          }
+        },
+        "accordion_item_eij4i7": {
+          "type": "accordion_item",
+          "settings": {
+            "question": "Can I take this daily?",
+            "answer": "<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi quaerat architecto maiores eius aliquid voluptatum nesciunt, dolorum asperiores veritatis itaque!</p>"
+          }
+        },
+        "accordion_item_UXrdxE": {
+          "type": "accordion_item",
+          "settings": {
+            "question": "Is this suitable for beginners?",
+            "answer": "<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi quaerat architecto maiores eius aliquid voluptatum nesciunt, dolorum asperiores veritatis itaque!</p>"
+          }
+        }
+      },
+      "block_order": [
+        "accordion_item_gW8bkU",
+        "accordion_item_BAtKnY",
+        "accordion_item_kHLwPL",
+        "accordion_item_aJgbxJ",
+        "accordion_item_eij4i7",
+        "accordion_item_UXrdxE"
+      ],
+      "name": "FAQs Section",
+      "settings": {
+        "bg_color": "",
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "mbl_padding_top": 0,
+        "mbl_padding_bottom": 40,
+        "bg_color_faqs": "#FAF7ED",
+        "item_border": "#faf7ed",
+        "heading": "Have Questions? We’ve Got Answers",
+        "description": "",
+        "button_text": "get started today",
+        "button_link": "#",
+        "button_icon": "shopify://shop_images/Frame_2147242027_1.svg",
+        "button_bg": "#000000",
+        "button_icon_bg": "#ffffff"
+      }
+    },
+    "166904322806a89075": {
+      "type": "apps",
+      "disabled": true,
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "complete_the_set_LAN4cq",
+    "recommendations",
+    "benefits_cQkaGh",
+    "story_behind_TKeagc",
+    "enjoy_slider_fPXa9h",
+    "special_section_74QzEN",
+    "video_slider_3AjVyW",
+    "money_back_aG9pad",
+    "testimonial_YNU6TX",
+    "pdp_faqs_tiNRVd",
+    "166904322806a89075"
+  ]
+}
